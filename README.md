@@ -14,13 +14,13 @@ x install firecrawl-mcp-server
 
 ## Code insight
 
-Total: **46,830** lines of code across **132** files in the top 5 languages.
+Total: **47,164** lines of code across **133** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 18,198 | 528 | 1,366 | 70 |
-| Json | 14,134 | 0 | 0 | 18 |
-| TypeScript | 12,319 | 1,378 | 883 | 40 |
+| JavaScript | 18,505 | 540 | 1,391 | 71 |
+| Json | 14,104 | 0 | 0 | 18 |
+| TypeScript | 12,376 | 1,423 | 893 | 40 |
 | Yaml | 2,160 | 4 | 634 | 3 |
 | Dockerfile | 19 | 8 | 11 | 1 |
 
@@ -33,26 +33,26 @@ Total: **46,830** lines of code across **132** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v3.36.1` (2026-11-03)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-11
 
 ## Popularity
 
-- **Stars**: 8,038 · **Forks**: 964 · **Open issues**: 134 · **Contributors**: 42
+- **Stars**: 8,040 · **Forks**: 966 · **Open issues**: 134 · **Contributors**: 42
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 371 · **Open PRs**: 108 · **Closed issues**: 29 · **Open issues**: 105 · **Commits**: 948
+- **Releases**: 17 · **Merged PRs**: 376 · **Open PRs**: 108 · **Closed issues**: 31 · **Open issues**: 103 · **Commits**: 953
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 68 | 26 | 0 | 4 | 64 |
-| last60d | 2026-10-11 | 1 | 161 | 47 | 0 | 17 | 185 |
-| 90d | 2026-09-11 | 1 | 237 | 61 | 0 | 24 | 373 |
-| last180d | 2026-06-13 | 1 | 305 | 82 | 2 | 43 | 506 |
-| 360d | 2025-12-15 | 1 | 338 | 100 | 8 | 61 | 582 |
-| last720d | 2024-12-20 | 14 | 370 | 108 | 28 | 105 | 939 |
+| 30d | 2026-11-11 | 0 | 64 | 26 | 1 | 3 | 69 |
+| last60d | 2026-10-12 | 1 | 164 | 47 | 1 | 16 | 190 |
+| 90d | 2026-09-12 | 1 | 242 | 61 | 2 | 22 | 378 |
+| last180d | 2026-06-14 | 1 | 310 | 82 | 4 | 40 | 511 |
+| 360d | 2025-12-16 | 1 | 342 | 100 | 10 | 59 | 587 |
+| last720d | 2024-12-21 | 14 | 375 | 108 | 30 | 103 | 944 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for firecrawl-mcp-server lives in the [x-cmd/install](https://g
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:36:39Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T17:17:32Z._
