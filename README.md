@@ -37,22 +37,22 @@ Total: **55,276** lines of code across **146** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 8,106 · **Forks**: 980 · **Open issues**: 135 · **Contributors**: 42
+- **Stars**: 8,117 · **Forks**: 980 · **Open issues**: 135 · **Contributors**: 42
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 410 · **Open PRs**: 116 · **Closed issues**: 31 · **Open issues**: 104 · **Commits**: 997
+- **Releases**: 17 · **Merged PRs**: 410 · **Open PRs**: 117 · **Closed issues**: 31 · **Open issues**: 104 · **Commits**: 997
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 84 | 30 | 1 | 4 | 89 |
-| last60d | 2026-10-21 | 1 | 167 | 51 | 1 | 12 | 195 |
-| 90d | 2026-09-21 | 1 | 265 | 66 | 2 | 22 | 389 |
-| last180d | 2026-06-23 | 1 | 333 | 91 | 4 | 39 | 534 |
-| 360d | 2025-12-25 | 1 | 375 | 107 | 9 | 60 | 610 |
-| last720d | 2024-12-30 | 14 | 408 | 116 | 30 | 104 | 985 |
+| 30d | 2026-11-21 | 0 | 84 | 30 | 1 | 4 | 75 |
+| last60d | 2026-10-22 | 1 | 159 | 50 | 1 | 12 | 169 |
+| 90d | 2026-09-22 | 1 | 259 | 67 | 2 | 22 | 338 |
+| last180d | 2026-06-24 | 1 | 331 | 92 | 4 | 39 | 521 |
+| 360d | 2025-12-26 | 1 | 375 | 108 | 9 | 60 | 610 |
+| last720d | 2024-12-31 | 14 | 408 | 117 | 30 | 104 | 985 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for firecrawl-mcp-server lives in the [x-cmd/install](https://g
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:52:01Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:40:02Z._
